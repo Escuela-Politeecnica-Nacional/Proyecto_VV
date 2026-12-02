@@ -1,0 +1,3 @@
+# Símbolos
+
+**Visto:** ✓

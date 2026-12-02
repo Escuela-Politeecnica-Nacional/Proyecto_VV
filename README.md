@@ -11,29 +11,64 @@ Link de proyecto: https://xbsoftware.com/case-studies-webdev/online-appointment-
 **A diferencia de** llevar el agendamiento en papel con atención limitada al horario presencial y disponibilidad del empleado,
 **nuestro producto** habilita el agendamiento en cualquier hora del día sin esperar al siguiente día hábil, notifica cambios o cancelaciones con opciones para el cliente y registra la trazabilidad mensual de citas completadas dentro del alcance de clientes y empleados del salón.
 
+**Atributos de calidad:**
+| atributo de calidad | cumple? |
+| --- | --- |
+| correctitud | ✓|
+| completitud | ✓|
+| exactitud | ✓|
+| consistencia | |
+| testabilidad | ✓|
+| legibilidad | ✓|
+
 ## Objetivos
-- Obj 1: Facilitar la reserva, modificación y cancelación de citas.
-- Obj 2: Optimizar la organización de horarios y la disponibilidad del personal.
-- Obj 3: Centralizar la información de clientes, empleados, servicios y establecimientos.
-- Obj 4: Facilitar la comunicación entre los establecimientos y sus clientes.
-- Obj 5: Mejorar la experiencia de los clientes en la gestión de sus citas.
+- Obj 1: Lograr que al menos el 30 % de los agendamientos y reagendamientos se completen en la aplicación web fuera del horario presencial o cuando un empleado esté ocupado, confirmando el turno al instante sin esperar respuesta hasta el día siguiente.
+
+- Obj 2: Lograr que el 100 % de las citas canceladas actualicen su estado y liberen o reajusten el horario en la agenda en menos de 1 minuto, evitando citas duplicadas o huecos sin reflejar en la disponibilidad.
+
+- Obj 3: Disminuir en al menos un 25 % los agendamientos perdidos por falta de respuesta o disponibilidad inmediata del personal respecto al registro en papel.
+
+**Atributos de calidad:**
+| atributo de calidad | cumple? |
+| --- | --- |
+| correctitud | ✓|
+| completitud | ✓|
+| exactitud | ✓|
+| consistencia | ✓|
+| testabilidad | ✓|
+| legibilidad | ✓|
 
 ## Capabilities
+**Propuesta 1**
+- Visualizar disponibilidad real en la web, agendar o reagendar citas en cualquier hora (incluyendo fuera del horario de atención) y cancelar citas sin esperar respuesta hasta el día siguiente.
 
-- [ ] CAP 01: Reserva de citas.
-- [ ] CAP 02: Modificación de citas.
-- [ ] CAP 03: Cancelación de citas.
-- [ ] CAP 04: Gestión de horarios del personal.
-- [ ] CAP 05: Consulta de disponibilidad de especialistas.
-- [ ] CAP 06: Asignación de especialistas a citas.
-- [ ] CAP 07: Gestión de clientes.
-- [ ] CAP 08: Gestión de empleados.
-- [ ] CAP 09: Gestión de servicios.
-- [ ] CAP 10: Gestión de establecimientos.
-- [ ] CAP 11: Notificación de citas.
-- [ ] CAP 12: Recordatorios de citas.
-- [ ] CAP 13: Consulta de servicios y especialistas.
-- [ ] CAP 14: Consulta del historial de citas.
+- Revisar los agendamientos programados, extender en tiempo real la duración de citas cuando sea necesario y cancelar citas.
+
+- Notificar al cliente ante cancelaciones o modificaciones, presentar un listado de opciones horarias y registrar si el cliente acepta el nuevo horario.
+
+**Propuesta 2**
+
+- [ ] CAP 01: Consulta de disponibilidad en tiempo real.
+
+- [ ] CAP 02: Agendamiento de citas (24/7, incluyendo fuera de horario de atención).
+
+- [ ] CAP 03: Consulta de agenda de citas del empleado.
+
+- [ ] CAP 04: Extensión de citas en tiempo real.
+
+- [ ] CAP 05: Notificación de citas.
+
+- [ ] CAP 06: Generación de horarios alternativos. (Revisar)
+
+**Atributos de calidad:**
+| atributo de calidad | cumple? |
+| --- | --- |
+| correctitud | ✓|
+| completitud | ✓|
+| exactitud | ✓|
+| consistencia | ✓|
+| testabilidad | ✓|
+| legibilidad | ✓|
 
 ## Matriz de trazabilidad: Objetivos - Capabilities
 

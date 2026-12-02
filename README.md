@@ -1,12 +1,15 @@
-# Proyecto_VV: Sistema de Gestión de Citas para Salones de Belleza
+Link de proyecto: https://xbsoftware.com/case-studies-webdev/online-appointment-scheduling-system-for-salons/?utm_source=chatgpt.com
+
+> # Proyecto_VV: Sistema de Programación de Citas para Salones de Belleza 
+  # Cambio de Gestión por Programación
+
 ## Visión del Producto
-**Para** los propietarios, administradores, empleados y clientes de salones de belleza,
-**quienes** necesitan gestionar y reservar citas de manera sencilla, organizada y eficiente,
-**el Sistema de Gestión de Citas para Salones de Belleza**
-**es una** herramienta de gestión de citas y servicios,
-**que** facilita la organización de horarios, la coordinación del personal y la reserva de servicios, mejorando la experiencia de los clientes.
-**A diferencia de** los métodos tradicionales de gestión de citas mediante agendas físicas, llamadas telefónicas y mensajes,
-**nuestro producto** permite centralizar la información, conocer la disponibilidad de los especialistas, gestionar reservas y facilitar la comunicación entre los establecimientos y sus clientes.
+**Para** clientes del salón de belleza y empleados del salón
+**quienes** dependen actualmente de un agendamiento en papel sin atención continua 24/7, exponiéndose a perder clientes cuando el empleado está ocupado o fuera del horario de atención y a no obtener respuesta hasta el día siguiente,
+**el** sistema de agendamiento del salón **es una** aplicación web de gestión de citas
+**que** permite consultar disponibilidad real, agendar o reagendar, incluso fuera del horario de atención, cancelar y extender citas en tiempo real con notificación al cliente y listado de opciones.
+**A diferencia de** llevar el agendamiento en papel con atención limitada al horario presencial y disponibilidad del empleado,
+**nuestro producto** habilita el agendamiento en cualquier hora del día sin esperar al siguiente día hábil, notifica cambios o cancelaciones con opciones para el cliente y registra la trazabilidad mensual de citas completadas dentro del alcance de clientes y empleados del salón.
 
 ## Objetivos
 - Obj 1: Facilitar la reserva, modificación y cancelación de citas.
